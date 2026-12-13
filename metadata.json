@@ -1,0 +1,6 @@
+{
+  "name": "Silvora",
+  "description": "Silvora — Timeless 925 sterling silver jewellery storefront offering rings, earrings, necklaces, bracelets, anklets, and watches crafted for everyday elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
